@@ -1,0 +1,7 @@
+C:\Users\corey\Desktop\My Programs\C#\KilometersConverter\KilometersConverter\obj\Debug\KilometersConverter.csproj.AssemblyReference.cache
+C:\Users\corey\Desktop\My Programs\C#\KilometersConverter\KilometersConverter\obj\Debug\KilometersConverter.csproj.CoreCompileInputs.cache
+C:\Users\corey\Desktop\My Programs\C#\KilometersConverter\KilometersConverter\bin\Debug\KilometersConverter.exe.config
+C:\Users\corey\Desktop\My Programs\C#\KilometersConverter\KilometersConverter\bin\Debug\KilometersConverter.exe
+C:\Users\corey\Desktop\My Programs\C#\KilometersConverter\KilometersConverter\bin\Debug\KilometersConverter.pdb
+C:\Users\corey\Desktop\My Programs\C#\KilometersConverter\KilometersConverter\obj\Debug\KilometersConverter.exe
+C:\Users\corey\Desktop\My Programs\C#\KilometersConverter\KilometersConverter\obj\Debug\KilometersConverter.pdb

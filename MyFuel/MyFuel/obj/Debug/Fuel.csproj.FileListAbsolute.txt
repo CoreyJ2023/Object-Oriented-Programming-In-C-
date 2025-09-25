@@ -1,0 +1,7 @@
+C:\Users\corey\Desktop\My Programs\C#\MyFuel\MyFuel\bin\Debug\MyFuel.exe.config
+C:\Users\corey\Desktop\My Programs\C#\MyFuel\MyFuel\bin\Debug\MyFuel.exe
+C:\Users\corey\Desktop\My Programs\C#\MyFuel\MyFuel\bin\Debug\MyFuel.pdb
+C:\Users\corey\Desktop\My Programs\C#\MyFuel\MyFuel\obj\Debug\Fuel.csproj.AssemblyReference.cache
+C:\Users\corey\Desktop\My Programs\C#\MyFuel\MyFuel\obj\Debug\Fuel.csproj.CoreCompileInputs.cache
+C:\Users\corey\Desktop\My Programs\C#\MyFuel\MyFuel\obj\Debug\MyFuel.exe
+C:\Users\corey\Desktop\My Programs\C#\MyFuel\MyFuel\obj\Debug\MyFuel.pdb

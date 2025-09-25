@@ -1,0 +1,7 @@
+C:\Users\corey\Desktop\My Programs\C#\AreaRectangle\AreaRectangle\bin\Debug\AreaRectangle.exe.config
+C:\Users\corey\Desktop\My Programs\C#\AreaRectangle\AreaRectangle\bin\Debug\AreaRectangle.exe
+C:\Users\corey\Desktop\My Programs\C#\AreaRectangle\AreaRectangle\bin\Debug\AreaRectangle.pdb
+C:\Users\corey\Desktop\My Programs\C#\AreaRectangle\AreaRectangle\obj\Debug\AreaRectangle.csproj.AssemblyReference.cache
+C:\Users\corey\Desktop\My Programs\C#\AreaRectangle\AreaRectangle\obj\Debug\AreaRectangle.csproj.CoreCompileInputs.cache
+C:\Users\corey\Desktop\My Programs\C#\AreaRectangle\AreaRectangle\obj\Debug\AreaRectangle.exe
+C:\Users\corey\Desktop\My Programs\C#\AreaRectangle\AreaRectangle\obj\Debug\AreaRectangle.pdb
